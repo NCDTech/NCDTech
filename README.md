@@ -12,6 +12,6 @@
 
 출처만 적으면 누구나 쓸 수 있습니다. 코드는 MIT, 글과 그림은 CC BY 4.0입니다.
 
-We are embedded developers. We build condition monitoring systems from the sensor circuit up to on-site AI, explain how they work, and share the parts you can build yourself.
+NCDTech builds condition monitoring systems from the sensor circuit up to on-site AI, explains how they work, and shares the parts you can build yourself.
 
 [홈페이지](https://ncdtech.org) / [YouTube](https://www.youtube.com/@NCDTech-Ai) / [Hugging Face](https://huggingface.co/NCDTech)
